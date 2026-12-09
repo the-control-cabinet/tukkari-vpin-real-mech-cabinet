@@ -18,6 +18,8 @@
 >   - flyback diodes
 > - **Instrumentation:** an ESP32 with **four clamp-on Hall sensors** reads every rail in Home Assistant. It captures **≈6 A pull-in** per coil, **15-30 A spikes** on the 24 V rail when coils fire, and confirms Dude's Cab's PWM hold works as intended: in a 2 % test the held flipper drew only **≈0.1 A**.
 > - **Status:** proven end to end on a laptop; the **dedicated PC is built** (RTX 5080 + Ryzen 7 9850X3D, £3,410; [doc 13](docs/13-pc-build.md), Nov 2026); the cab software set-up, the screens (including a projector fed by a Pi-based **internal gameplay camera**) and the full DOF write-up are next. Interior layout drawings Rev A are done ([below](#interior-layout-drawings)).
+>
+> **Where it stands (9 Dec 2026):** dedicated PC built and the power distribution fused and tested (RUEF160 on the 24 V rail); software set-up next.
 
 **Portfolio position:** a working electromechanical control system. It has the same disciplines as a BMS panel: power distribution, protection coordination, an I/O schedule, field-device commissioning and instrumentation.
 

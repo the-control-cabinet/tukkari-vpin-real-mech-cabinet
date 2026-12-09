@@ -1,5 +1,8 @@
 # Changelog
 
+## [2.7.7] - 2026-12-09 (batch 34, repo review)
+- README: dated "Where it stands (9 Dec 2026)" line added.
+
 ## [2.7.6] - 2026-12-01 (batch 22)
 - LICENSE: copyright holder added.
 
