@@ -19,7 +19,7 @@
 > - **Instrumentation:** an ESP32 with **four clamp-on Hall sensors** reads every rail in Home Assistant. It captures **≈6 A pull-in** per coil, **15-30 A spikes** on the 24 V rail when coils fire, and confirms Dude's Cab's PWM hold works as intended: in a 2 % test the held flipper drew only **≈0.1 A**.
 > - **Status:** proven end to end on a laptop; the **dedicated PC is built** (RTX 5080 + Ryzen 7 9850X3D, £3,410; [doc 13](docs/13-pc-build.md), Nov 2026); the cab software set-up, the screens (including a projector fed by a Pi-based **internal gameplay camera**) and the full DOF write-up are next. Interior layout drawings Rev A are done ([below](#interior-layout-drawings)).
 >
-> **Where it stands (9 Dec 2026):** dedicated PC built and the power distribution fused and tested (RUEF160 on the 24 V rail); software set-up next.
+> **Where it stands (11 Dec 2026):** dedicated PC built and the power distribution fused and tested (RUEF160 on the 24 V rail); all 28 3D-printed mounts listed with designer credits and sources ([3D printed parts](hardware/3d-printed-parts.md)); software set-up next.
 
 **Portfolio position:** a working electromechanical control system. It has the same disciplines as a BMS panel: power distribution, protection coordination, an I/O schedule, field-device commissioning and instrumentation.
 
@@ -406,6 +406,7 @@ Full table, plus the pending tests: [test record](docs/test-record.md).
 - [x] **Interior layout drawings Rev A** (8 sheets, 26 Nov).
 - [ ] **Interior layout drawings Stage 2:** 3rd level (playfield ARGB strips), under-cab level (under-cab strips), and a wiring-routing set (routes, gauge, colour by circuit type).
 - [x] **PC build documentation:** parts, lessons and connections in [doc 13](docs/13-pc-build.md); video done.
+- [x] **3D printed parts:** all 28 listed with designer credits and sources ([hardware/3d-printed-parts.md](hardware/3d-printed-parts.md)); STLs linked, not re-hosted (non-commercial licences).
 - [ ] **PC finishing:** machine screws for the 3D prints, GPU port-to-screen plan, GPU bracket redesign, wiring tidy, Part 2 commissioning video.
 - [ ] **Videos:** 2nd gear motor, "Double Bass" SSF, new HD matrix mount; then the MM topper install, DudesCab nudging, cab software, HA current-clamp monitoring.
 - [ ] Optional: HA table-aware lighting (MQTT from PinUp scripts + Hue colour extraction).
@@ -433,7 +434,6 @@ Full table, plus the pending tests: [test record](docs/test-record.md).
 
 | Item | Where it will go |
 |---|---|
-| **All STLs used**, with links (and files where licences allow), including any that differ from the original plan | [hardware/3d-printed-parts.md](hardware/3d-printed-parts.md), `hardware/stl/` |
 | **All DOF config files** (`directoutputconfig30.ini` / `90.ini`) and the Dude's Cab Configurator export | `config/dof/` |
 | **Custom toys, mechanical:** DOF toy definitions, combos and settings for every real-mech device (the 10-output bumper profile, knocker, chimes, shell bells, repeating bell, gear motors, shaker, blower, beacons, strobes) | `config/dof/` + [doc 06](docs/06-software-dof-and-configuration.md) |
 | **Custom toys, ARGB:** every addressable strip and segment, its LED count, Arrangement and DOF output, flashers (including the 14-flasher custom topper), MX buttons, rings, fans, undercab and side strips | `config/dof/` + [doc 03](docs/03-lighting-and-hd-matrix.md) |
@@ -489,7 +489,7 @@ Full set with descriptions: [doc 12 · Diagrams](docs/12-diagrams.md). Click a p
 - [I finally built the PC for my Tukkari Virtual Pinball cabinet!](https://www.youtube.com/watch?v=49bwwH7yKdk)
 - Shorts: [Pop bumper correction](https://www.youtube.com/shorts/0rA8RSkf7PE) · [Install LEDs in your pop bumpers](https://www.youtube.com/shorts/WHq9BmF19uA) · [Real Mech assembly (short)](https://www.youtube.com/shorts/efrVuufDd_M) · [MM custom topper](https://www.youtube.com/shorts/UcTnN8SDz70) · [MM Pin Gulp](https://www.youtube.com/shorts/XHSpaCP9QCE) · [Coming soon](https://www.youtube.com/shorts/IUJwHqt_WBU)
 
-Coming next: the 2nd gear motor, "Double Bass" SSF and a new HD matrix mount.
+Coming next: **Awesome 3D Prints for Your VPin Cabinet** (all 28 printed parts, [credits and sources](hardware/3d-printed-parts.md)), the 2nd gear motor, "Double Bass" SSF and a new HD matrix mount.
 
 What each video contributed: [11 · Videos](docs/11-videos.md)
 
@@ -514,7 +514,7 @@ What each video contributed: [11 · Videos](docs/11-videos.md)
 | [13 PC build](docs/13-pc-build.md) | Why (4 screens, 4K 144 Hz OLED playfield, VR later), parts and prices, build lessons, connections, open items |
 | [Decision log](docs/decision-log.md) · [Test record](docs/test-record.md) | Locked choices; test results |
 | [Parts list](hardware/parts-list.md) ([xlsx](hardware/parts-list.xlsx)) | Every part, with link, notes and installed/planned status |
-| [3D printed parts](hardware/3d-printed-parts.md) | STLs used, with source links |
+| [3D printed parts](hardware/3d-printed-parts.md) ([csv](data/3d-printed-parts.csv)) | All 28 printed mounts: designer credits, download sources, licence note |
 
 ```
 .
@@ -524,11 +524,12 @@ What each video contributed: [11 · Videos](docs/11-videos.md)
 │   ├── esphome/        ← rail-monitor YAML (to come)
 │   └── homeassistant/  ← rail current dashboard card
 ├── data/points-list.csv            ← I/O schedule (draft)
+├── data/3d-printed-parts.csv       ← the 28 printed parts, designers, sources
 ├── diagrams/*.pdf + previews/*.png ← wiring diagrams (kebab-case names)
 ├── diagrams/interior-layout-rev-a/ ← interior layout drawings: PDF, sheet PNGs, HTML source
 ├── docs/                           ← 01-13, decision log, test record
 ├── hardware/parts-list.xlsx · .md  ← full parts list (installed / planned)
-├── hardware/3d-printed-parts.md    ← STLs used, with links
+├── hardware/3d-printed-parts.md    ← 28 printed parts, credits and sources
 └── images/                         ← build photos
 ```
 

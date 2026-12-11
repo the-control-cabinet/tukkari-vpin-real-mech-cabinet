@@ -32,7 +32,7 @@ Channel: **[The Control Cabinet on YouTube](https://www.youtube.com/channel/UC5C
 
 Earlier shorts also cover thermistors (RUEF160), modified MX button leaf mounts and 3D-printed coin-leaf mounts.
 
-**Coming next:** why I installed a 2nd gear motor; doubling up on SSF ("Double Bass"); a new and improved HD matrix mount for the Tukkari cabinet. **Later:** installing the custom Medieval Madness topper, optimising nudging with DudesCab, setting up the cab software, and monitoring the cab in Home Assistant with current clamps. Also planned: the internal gameplay camera.
+**Coming next:** **Awesome 3D Prints for Your VPin Cabinet**: all 28 printed mounts and parts, with designer credits and sources in [3D printed parts](../hardware/3d-printed-parts.md) (link added here once uploaded); why I installed a 2nd gear motor; doubling up on SSF ("Double Bass"); a new and improved HD matrix mount for the Tukkari cabinet. **Later:** installing the custom Medieval Madness topper, optimising nudging with DudesCab, setting up the cab software, and monitoring the cab in Home Assistant with current clamps. Also planned: the internal gameplay camera.
 
 **Corrections policy.** Published videos aren't re-uploaded to fix mistakes (that resets their stats); corrections go in cards, pinned comments, these docs, or a follow-up video. Known: the pop bumper guide's coil wiring and fibre yoke position (above); the in-line fuses video's branch-fusing addendum (above).
 

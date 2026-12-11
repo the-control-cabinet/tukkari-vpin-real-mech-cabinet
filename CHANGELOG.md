@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.8.0] - 2026-12-11 (batch 37)
+- hardware/3d-printed-parts.md rewritten: all 28 printed mounts and parts with designer credits, download sources and a licence note (as confirmed for the video "Awesome 3D Prints for Your VPin Cabinet"); the 3 "link to add" rows resolved; non-video parts kept in their own table.
+- New data/3d-printed-parts.csv (same 28 rows).
+- README: status line (11 Dec), roadmap tick, "Still to add" STL row removed (done: linked, not re-hosted under the licences), repository map and Videos "coming next".
+- docs/11-videos.md: the 3D prints video under "Coming next".
+
 ## [2.7.7] - 2026-12-09 (batch 34, repo review)
 - README: dated "Where it stands (9 Dec 2026)" line added.
 
